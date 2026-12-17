@@ -79,3 +79,10 @@ python scripts/apk_runtime_verify.py <apk路径> --stage all
 
 MIT License（见 `LICENSE`）。教训库中的经验按原样分享，不保证适配你的具体环境；
 按「下次做」执行前请自行核对路径与版本。
+
+## 仓库
+
+https://github.com/FLdQian/delivery-self-check （Public，由法拉蒂乾维护，欢迎 issue / PR）。
+
+安装后自检：进入技能目录跑 `python scripts/verify.py SKILL.md README.md --pass 1`，
+全 PASS 即表示技能包完整。
