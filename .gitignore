@@ -1,0 +1,21 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 验证器基线/临时产物
+*.baseline.json
+dsc-*.json
+.verify-baseline*.json
+
+# 脱敏构建临时目录（含原始私有数据，绝不入库）
+_build/
+*.raw.md
+sanitize.py
+
+# 编辑器/系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
