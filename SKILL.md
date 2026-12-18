@@ -34,8 +34,14 @@ disable-model-invocation: false
   compress ref 失效……）。每次开工扫一遍索引表，命中标签再读对应 G 条目正文。
 - `references/checklist.md`：分类型必查项（脚本/前端/插件配置/文档 Office/数据表格/技能提示词/交付卫生）。
 
-> 教训库里的绝对路径已脱敏为 `<HOME>` / `<WORKSPACE>` / `<SDK>` 等占位符；
-> 用之前替换成你自己机器上的实际路径。
+> 教训库里的路径是历史案例的叙述文字，已脱敏成 `<HOME>` / `<WORKSPACE>` /
+> `<SKILL_DIR>` / `<SDK>` 等占位符。它们**不是配置、不需要改文件**——读到时把
+> 占位符理解成你自己机器上对应的位置即可；技能本体全部用相对路径
+> （`references/...`、`scripts/...`），换电脑开箱即用。
+>
+> 唯一需要按本机设置的是可选的 APK 真机验证脚本 `apk_runtime_verify.py`：
+> 用它时通过 `APKSTART_EXE` / `APKSTART_DATA` / `ANDROID_SDK_ROOT` 环境变量
+> 或 `--adb` / `--apkstart` 参数指向你自己的工具，不做 APK 交付则完全不用配。
 
 ## Pass 1 — 语义自审（不许开编辑器，先开需求）
 

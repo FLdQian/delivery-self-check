@@ -71,7 +71,9 @@ python scripts/apk_runtime_verify.py <apk路径> --stage all
 - 设备号、卡密、机器码哈希、uid → `<DEVICE_ID>` / `<LICENSE_KEY>` / `<OLD_HASH>` / `<UID>` …
 
 `verify.py` 的 node 探测改用环境变量 + PATH；`apk_runtime_verify.py` 的默认工具路径
-改用环境变量/命令行参数，不再写死任何个人机器路径。使用时按占位符替换成本机实际值。
+改用环境变量/命令行参数，不再写死任何个人机器路径。教训库路径是叙述性占位符，
+换环境后按自己机器的对应位置理解即可，技能本体（SKILL.md + references + verify.py）
+开箱即用，无需改文件。
 `verify.py` 还能识别带 `-oss`/`-release` 等后缀的发布目录名，frontmatter 的 `name` 与
 这类目录比较时会自动剥离后缀，不会误报「name 与目录名不一致」。
 
